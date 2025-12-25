@@ -1,0 +1,115 @@
+@media (max-width: 1200px) {
+    .search-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .search-right.active {
+        margin-top: 1rem;
+    }
+
+    .search-results {
+        max-height: 400px;
+    }
+
+    .asset-detail,
+    .chat-container {
+        max-height: 400px;
+    }
+}
+
+@media (max-width: 1024px) {
+    main { 
+        padding: 1rem; 
+    }
+
+    .layer1-grid { 
+        grid-template-columns: 1fr; 
+    }
+
+    .layer0-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 768px) {
+    main { 
+        padding: 0.8rem; 
+    }
+
+    .layer0-grid { 
+        grid-template-columns: 1fr; 
+    }
+
+    .filter-controls { 
+        flex-direction: column; 
+    }
+
+    .filter-btn { 
+        width: 100%; 
+    }
+
+    table { 
+        font-size: 0.75rem; 
+    }
+
+    th, td { 
+        padding: 0.4rem; 
+    }
+
+    .search-filters { 
+        grid-template-columns: 1fr; 
+    }
+
+    .asset-field { 
+        grid-template-columns: 100px 1fr; 
+    }
+
+    .search-filters input,
+    .search-filters select {
+        width: 100%;
+    }
+
+    .layer0-card {
+        padding: 0.8rem;
+    }
+
+    .card-value {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-content {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    #navTabs {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .nav-tab {
+        flex: 1;
+        min-width: calc(33.333% - 0.2rem);
+    }
+
+    main {
+        padding: 0.5rem;
+    }
+
+    .layer0-grid,
+    .layer1-grid {
+        gap: 0.5rem;
+    }
+
+    .asset-field {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+    }
+
+    .search-filters {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+}

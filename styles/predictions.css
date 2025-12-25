@@ -1,0 +1,218 @@
+/* ========================================
+   ESTIMATIVAS - CSS REFORMULADO
+   Foco em simplicidade e clareza executiva
+   ======================================== */
+
+/* CARDS EXECUTIVOS */
+.predictions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.prediction-card {
+    background: var(--bg-sec);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    border-top: 4px solid var(--accent);
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.prediction-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.prediction-card .card-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.8rem;
+}
+
+.prediction-card .card-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+    font-family: 'Courier New', monospace;
+}
+
+.prediction-card .card-desc {
+    font-size: 0.8rem;
+    color: var(--text3);
+    font-style: italic;
+}
+
+.section-subtitle {
+    font-size: 0.9rem;
+    color: var(--text2);
+    margin-top: -0.8rem;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+/* GRÁFICO BOX */
+.chart-box {
+    background: var(--bg-sec);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.chart-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text1);
+    margin-bottom: 0.5rem;
+}
+
+.chart-subtitle {
+    font-size: 0.85rem;
+    color: var(--text3);
+    margin-bottom: 1.2rem;
+    font-style: italic;
+}
+
+.chart-wrapper {
+    position: relative;
+    height: 350px;
+    margin-bottom: 1.2rem;
+}
+
+.chart-insight {
+    background: var(--bg-ter);
+    border-left: 3px solid var(--accent);
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    color: var(--text2);
+    line-height: 1.6;
+}
+
+.chart-insight p {
+    margin: 0.5rem 0;
+}
+
+.chart-insight strong {
+    color: var(--text1);
+    font-weight: 600;
+}
+
+/* INSIGHT CARD FINAL */
+.insight-card {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(16, 185, 129, 0.05));
+    border: 2px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.insight-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text1);
+    margin-bottom: 1.2rem;
+}
+
+.insight-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.insight-content p {
+    font-size: 0.95rem;
+    color: var(--text2);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.insight-content strong {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* LOADING */
+.loading-spinner {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: var(--text2);
+}
+
+.loading-spinner p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* ========================================
+   RESPONSIVO
+   ======================================== */
+
+@media (max-width: 1200px) {
+    .predictions-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .chart-wrapper {
+        height: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .predictions-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .prediction-card {
+        padding: 1.2rem;
+    }
+    
+    .prediction-card .card-value {
+        font-size: 1.8rem;
+    }
+    
+    .chart-box {
+        padding: 1rem;
+    }
+    
+    .chart-wrapper {
+        height: 280px;
+    }
+    
+    .insight-card {
+        padding: 1.5rem;
+    }
+    
+    .insight-content p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .chart-wrapper {
+        height: 250px;
+    }
+    
+    .prediction-card .card-value {
+        font-size: 1.5rem;
+    }
+    
+    .prediction-card .card-label {
+        font-size: 0.65rem;
+    }
+}

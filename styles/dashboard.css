@@ -1,0 +1,97 @@
+.layer0-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.layer0-card {
+    background: var(--bg-sec);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.2rem;
+    box-shadow: var(--shadow-sm);
+    border-top: 4px solid;
+}
+
+.layer0-card.total { 
+    border-top-color: var(--primary); 
+}
+
+.layer0-card.priority { 
+    border-top-color: var(--error); 
+}
+
+.layer0-card.deferrable { 
+    border-top-color: var(--accent); 
+}
+
+.card-label { 
+    font-size: 0.7rem; 
+    font-weight: 700; 
+    color: var(--text3); 
+    text-transform: uppercase; 
+    letter-spacing: 0.5px; 
+    margin-bottom: 0.5rem; 
+}
+
+.card-value { 
+    font-size: 2rem; 
+    font-weight: 700; 
+    margin-bottom: 0.3rem; 
+}
+
+.card-status { 
+    font-size: 0.85rem; 
+    color: var(--text2); 
+    margin-bottom: 0.3rem; 
+    font-weight: 500; 
+}
+
+.card-desc { 
+    font-size: 0.8rem; 
+    color: var(--text3); 
+    line-height: 1.4; 
+}
+
+.layer0-chart {
+    background: var(--bg-sec);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.chart-wrapper { 
+    width: 100%; 
+    height: 300px; 
+    position: relative; 
+}
+
+.layer1-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 1.5rem;
+}
+
+.chart-box {
+    background: var(--bg-sec);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.chart-title { 
+    font-size: 0.9rem; 
+    font-weight: 600; 
+    margin-bottom: 0.8rem; 
+    color: var(--text1); 
+}
+
+.chart-insight { 
+    font-size: 0.8rem; 
+    color: var(--text2); 
+    margin-top: 0.6rem; 
+    font-style: italic; 
+}
